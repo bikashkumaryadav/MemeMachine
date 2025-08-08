@@ -1,0 +1,125 @@
+/* styles.css */
+
+* { box-sizing: border-box; }
+body {
+  position: relative;
+  margin: 0;
+  background: #1a1a1a;
+  color: #f5f5f5;
+  font-family: 'Roboto', sans-serif;
+  padding-top: 0; /* reset any top padding */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Position title in top-left */
+.app-title {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  margin: 0;
+  font-size: 1.75rem;
+  color: #feb47b;
+  letter-spacing: 1px;
+}
+
+.meme-generator {
+  background: #252526;
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  margin-top: 0; /* ensure it's below the title */
+}
+
+.meme-content {
+  margin-bottom: 1rem;
+}
+
+.meme-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+.image-container {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.image-container img {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.meme-author {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #bbb;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.buttons button {
+  flex: 1;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.prev-btn, .next-btn {
+  background: #444;
+  color: #fff;
+}
+
+.generate-meme-button {
+  background: #007acc;
+  color: #fff;
+}
+
+.prev-btn:disabled, .next-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.buttons button:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+
+.status-message {
+  font-size: 0.9rem;
+  color: #ccc;
+  height: 1.2rem;
+  margin: 0;
+}
+
+/* Footer */
+.site-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  padding: 0.75rem 0;
+  background: #1a1a1a;
+  color: #888;
+  font-size: 0.8rem;
+  box-shadow: 0 -1px 4px rgba(0,0,0,0.5);
+}
